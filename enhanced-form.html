@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML5 Lists, Tables, Media, and Form Assignment">
+    <title>Enhanced HTML5 Form</title>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Enhanced HTML5 Assignment</h1>
+        <p>This page demonstrates lists, tables, media, and a complete HTML5 form.</p>
+    </header>
+
+    <hr>
+
+    <!-- Lists Section -->
+    <section>
+        <h2>Programming Languages I Want to Learn</h2>
+        <ul>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>Java</li>
+            <li>SQL</li>
+        </ul>
+
+        <h2>Steps to Build a Website</h2>
+        <ol>
+            <li>Plan the website structure</li>
+            <li>Create HTML layout</li>
+            <li>Style with CSS</li>
+            <li>Add interactivity with JavaScript</li>
+            <li>Deploy the website</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <!-- Table Section -->
+    <section>
+        <h2>Course Schedule</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Course</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>HTML & CSS Basics</td>
+                    <td>9:00 AM - 11:00 AM</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>JavaScript Fundamentals</td>
+                    <td>9:00 AM - 11:00 AM</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>Database Management</td>
+                    <td>9:00 AM - 11:00 AM</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- Media Section -->
+    <section>
+        <h2>Featured Media</h2>
+        <img src="https://via.placeholder.com/300" alt="Placeholder Image" width="300">
+        <br><br>
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <hr>
+
+    <!-- HTML5 Form Section -->
+    <section>
+        <h2>Registration Form</h2>
+        <form action="#" method="post">
+            
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required><br><br>
+                
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+                
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" minlength="6" placeholder="Enter password" required><br><br>
+                
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required><br><br>
+                
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="e.g. 0712345678" required><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences</legend>
+
+                <label for="course">Select Course:</label><br>
+                <select id="course" name="course" required>
+                    <option value="">-- Select --</option>
+                    <option value="html">HTML & CSS</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="python">Python</option>
+                </select><br><br>
+
+                <label>Mode of Study:</label><br>
+                <input type="radio" name="mode" value="online" required> Online
+                <input type="radio" name="mode" value="offline"> Offline
+                <br><br>
+
+                <label>Skills You Have:</label><br>
+                <input type="checkbox" name="skills" value="html"> HTML
+                <input type="checkbox" name="skills" value="css"> CSS
+                <input type="checkbox" name="skills" value="js"> JavaScript
+            </fieldset>
+
+            <br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 My HTML5 Assignment | Designed for PLP Academy</p>
+    </footer>
+
+</body>
+</html>
